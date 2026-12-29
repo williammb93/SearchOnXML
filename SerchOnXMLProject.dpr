@@ -2,7 +2,7 @@ program SerchOnXMLProject;
 
 uses
   Vcl.Forms,
-  SerchOnXML in '..\..\..\..\Desktop\SerchOnXML.pas' {Form1};
+  SerchOnXML in 'SerchOnXML.pas' {Form1};
 
 {$R *.res}
 

@@ -54,5 +54,4 @@ Requer Windows e Delphi 10.4.
 ## Limitações
 
 - Os caminhos de entrada e saída são fixos no código.
-- O `SerchOnXMLProject.dpr` referencia o `SerchOnXML.pas` por um caminho externo à pasta do projeto. Se o Delphi não encontrar a unit, remova-a do projeto e adicione a que está neste repositório.
 - Valores que contêm vírgula não são colocados entre aspas no CSV.
